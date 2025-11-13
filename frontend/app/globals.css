@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-max-w: 800px;
+}
+
+.container {
+  max-width: var(--app-max-w);
+}
